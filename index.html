@@ -190,6 +190,11 @@ textarea:focus{outline:none;border-color:#4a5160}
 .video .vt{position:absolute;left:28px;bottom:24px}
 .video .vt b{font-size:22px;display:block}
 .video .vt span{color:var(--mut);font-size:14px}
+.vidwrap{margin-top:48px;display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:48px;align-items:center}
+.vidwrap video{width:100%;aspect-ratio:9/16;border-radius:22px;border:1px solid var(--line);background:#000;box-shadow:0 40px 100px -40px rgba(0,0,0,.9)}
+.vtext h3{font-size:clamp(26px,3vw,40px);margin:14px 0 14px}
+.vtext p{color:var(--mut);max-width:520px}
+@media (max-width:960px){.vidwrap{grid-template-columns:1fr}.vidwrap video{max-width:380px;margin:0 auto}}
 .final{text-align:center;padding:140px 0 120px}
 .final h2{font-size:clamp(44px,7vw,96px)}
 .contact{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:36px}
@@ -390,9 +395,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <div class="pc rv"><div class="n">02</div><h3>Fertig schlägt perfekt.</h3><p>Lieber machen als zerreden. Ein laufender Prototyp sagt mehr als zehn Folien, verbessert wird danach.</p></div>
       <div class="pc rv"><div class="n">03</div><h3>Dranbleiben.</h3><p>Wenn keiner ans Telefon geht, rufe ich nochmal an. Im Handel lernt man, dass das Tagesgeschäft nicht wartet.</p></div>
     </div>
-    <div class="video rv" id="video">
-      <div class="play">▶</div>
-      <div class="vt"><b>60 Sekunden über mich</b><span>Geschnitten mit KI, natürlich.</span></div>
+    <div class="vidwrap rv" id="video">
+      <video controls playsinline preload="metadata" poster="video-poster.jpg">
+        <source src="bewerbung-video.mp4" type="video/mp4">
+      </video>
+      <div class="vtext">
+        <div class="eyebrow">Video · 3 Minuten</div>
+        <h3>19:30 Uhr, langer Tag.<br><span class="hl">Die Bewerbung geht trotzdem raus.</span></h3>
+        <p>Wer ich bin, wo ich herkomme und warum ich zu euch passe. Mit Bax, dem Kater. Untertitel und Einblendungen hat die KI gemacht, natürlich.</p>
+      </div>
     </div>
   </div>
 </section>
